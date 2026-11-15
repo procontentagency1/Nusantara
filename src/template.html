@@ -1285,6 +1285,7 @@ function newGame(nat) {
   for (const k in NATS) { const cap = capOf(k); if (!cap) continue; const regs = k === nat ? Math.max(1, Math.round(e.fl*.5)) : Math.max(1, Math.round(aiFl(k)*.6)); mkArmy(k, regs, cap.id); }
   if(EAST_PROFILE[nat])addMod('east_tradition','Tradisi '+nat,-1,EAST_PROFILE[nat].tradition);
   if(alive('Goryeo')&&alive('Yuan')){setSubject('Goryeo','Yuan','tributary',120);G.rel[pairKey('Goryeo','Yuan')]=60;}
+  if(alive('Sakya')&&alive('Yuan')){setSubject('Sakya','Yuan','tributary',120);G.rel[pairKey('Sakya','Yuan')]=55;}
   syncRegs();
 }
 function econ() {
@@ -3020,7 +3021,7 @@ const loanSize = dev => Math.max(20, Math.floor(dev*.5));
 const loanRate = () => Math.max(1, 4 + Math.max(0, -G.stab) + (G.bank > 0 ? 5 : 0) + modSum('int'));
 function syncLoans() { G.loans = G.ln.reduce((a, l) => a + l.a, 0); }
 function fixSave() {
-  fixEastWorld(); fixEqualAreaWorld(); fixSouthWorld(); fixExploration();
+  fixEastWorld(); fixEqualAreaWorld(); fixSouthWorld(); fixDetailWorld(); fixExploration();
   G.claims=[...new Set((G.claims || []).map(Number).filter(id=>PROV[id] && PROV[id].k==='L'))];
   G.missions ||= []; G.flags ||= {}; G.mod ||= []; G.fired ||= []; G.evq ||= []; G.infl ||= 0; G.bank ||= 0;
   G.ln ||= (G.loans > 0 ? [{ a:G.loans, left:60 }] : []); syncLoans(); fixRel(); fixSubjects(); fixTrade(); fixKingdomContent(); fixResources(); fixMilitary(); fixExpansion(); fixNavy(); fixResourceTrade(); fixWorld();
@@ -3592,7 +3593,7 @@ const TRADE_NODES = [
 ];
 const TRADE_BY_ID=Object.fromEntries(TRADE_NODES.map(n=>[n.id,n]));
 function tradeNode(p) {
- const n=p.nat;if(EAST_PROFILE[n])return ['india_south','india_sultan','sri_lanka'].includes(EAST_PROFILE[n].region)?'bengal': ['japan','ainu'].includes(EAST_PROFILE[n].region)?'nippon':EAST_PROFILE[n].region==='korea'?'korea':['china','taiwan','ryukyu'].includes(EAST_PROFILE[n].region)?'hangzhou':'siam';
+ const n=p.nat;if(['Sakya','Moghulistan','Qaraunas','Horde Emas'].includes(n))return 'hangzhou';if(['Arakan','Ahom'].includes(n))return 'bengal';if(EAST_PROFILE[n])return ['india_south','india_sultan','sri_lanka'].includes(EAST_PROFILE[n].region)?'bengal': ['japan','ainu'].includes(EAST_PROFILE[n].region)?'nippon':EAST_PROFILE[n].region==='korea'?'korea':['china','taiwan','ryukyu'].includes(EAST_PROFILE[n].region)?'hangzhou':'siam';
  if(['Bintan','Tumasik','Pahang','Kelantan','Kadaram','Langkasuka'].includes(n))return 'malaka';
  if(['Siam','Khmer','Champa','Tenasserim'].includes(n))return 'siam';
  if(['Minahasa','Gorontalo','Luwu','Makassar','Konawe','Banggai','Buton','Visayas','Mindanao','Sulu'].includes(n))return 'sulawesi';
@@ -4105,7 +4106,7 @@ function resourceTradeHTML(){
 
 /* ---------- Asia Timur 1350: profil, migrasi, misi dan peristiwa ---------- */
 // Ekspansi Asia Selatan: koordinat v3 bergeser ke kanan; skala geografis tetap.
-const SOUTH_NATIONS=['Delhi','Bahmani','Vijayanagara','Madurai','Calicut','Warangal','Bengal','Odisha','Gampola','Jaffna','Nepal','Sindh'];
+const SOUTH_NATIONS=['Delhi','Bahmani','Vijayanagara','Madurai','Calicut','Warangal','Bengal','Odisha','Gampola','Jaffna','Nepal','Sindh','Kashmir','Mewar','Ahom','Kamata','Tripura','Reddi','Venad','Kolathunadu','Kochi'];
 function fixSouthWorld(){
  if(!G||(G.mapVersion||1)>=4)return;
  const old=G.mapVersion||1, shift=25*1600/54;
@@ -4121,6 +4122,20 @@ function fixSouthWorld(){
  // Save lama mempertahankan pengetahuan atas seluruh wilayah peta sebelumnya.
  if(!G.explored){G.explored={};for(const p of provs)if(p.id<=228)G.explored[p.id]=true;}
  G.mapVersion=4;addLog('Asia Selatan tersedia; posisi armada dan save dipertahankan.');
+}
+// Peta v5: wilayah dipecah lebih rinci dan negara baru ditambahkan. ID lama tetap; hanya ID baru yang diisi.
+function fixDetailWorld(){
+ if(!G||(G.mapVersion||1)>=5)return;
+ const fresh=[];for(const p of provs)if(p.k==='L'&&G.own[p.id]===undefined){G.own[p.id]=BASE_OWN[p.id];fresh.push(p);if(G.pr)G.pr[p.id]=initialEastReligion(p);}
+ for(const p of fresh)if(G.own[p.id]===G.nat&&!G.pv[p.id]){const d=baseDev(p);G.pv[p.id]={t:d[0],p:d[1],m:d[2],bld:[],cons:[]};}
+ if(G.explored){const known=new Set(provs.filter(p=>p.k==='L'&&G.explored[p.id]&&!fresh.includes(p)).map(p=>p.nat));for(const p of fresh)if(known.has(p.nat)||G.own[p.id]===G.nat)G.explored[p.id]=true;}
+ setWorld();
+ for(const n of EAST_ASIA.detailNations||[]){if(!NATS[n]||!alive(n)||!fresh.some(p=>p.nat===n))continue;
+  if(!G.armies.some(a=>a.nat===n)){const cap=capOf(n);if(cap)mkArmy(n,Math.max(2,Math.round(NATS[n].dev/18)),cap.id);}
+  if(G.fleets&&!G.fleets.some(f=>f.nat===n)){const ports=portsOf(n);if(ports.length)makeFleet(n,ports[0],['patrol','dayung']);}
+ }
+ if(fresh.some(p=>p.nat==='Sakya')&&alive('Sakya')&&alive('Yuan')&&!G.subj?.Sakya&&!G.tributaries?.Sakya){setSubject('Sakya','Yuan','tributary',120);G.rel[pairKey('Sakya','Yuan')]=55;}
+ G.mapVersion=5;addLog('Peta Asia Selatan dan Timur diperinci; kepemilikan dan progres lama dipertahankan.');
 }
 function explored(id){return phase!=='game'||!G||!!G.explored?.[id];}
 function knownNation(n){return !G?.explored||n===G.nat||(OWNED[n]||[]).some(id=>!!G.explored[id])||atWar(G.nat,n)||allied(G.nat,n)||subjectMaster(n)===G.nat||subjectMaster(G.nat)===n;}

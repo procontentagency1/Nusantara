@@ -166,3 +166,5 @@ LAND.push(
  ['Thatta',67.99,24.75,'Sindh','indep','coast',1],['Sehwan',67.86,26.43,'Sindh','indep','plains',2]
 );
 SEA.push(['Laut Arab',69.8,18.0],['Pesisir Gujarat',70.5,22.0],['Laut Malabar',72.2,12.0],['Laut Lakadewa',74.0,6.0],['Samudra Hindia Barat Daya',76.5,-3.0],['Teluk Mannar',79.1,8.7],['Pesisir Coromandel',81.0,13.0],['Teluk Benggala Barat',84.0,15.0],['Teluk Benggala Utara',88.0,20.0],['Teluk Benggala Selatan',86.0,5.0],['Samudra Hindia Tengah Barat',84.0,-5.0]);
+import { applyDetail } from './seeds-detail.mjs';
+applyDetail(LAND);

@@ -2112,6 +2112,930 @@
           "historical": false
         }
       ]
+    },
+    "Kashmir": {
+      "region": "india_sultan",
+      "capital": "Srinagar",
+      "culture": "Lembah Kashmir, tradisi Persia dan Sanskerta",
+      "relig": "Islam Sunni",
+      "provinceRel": "Hindu",
+      "gov": "Kesultanan Kashmir",
+      "title": "Sultan",
+      "ruler": "Alauddin Shah",
+      "real": true,
+      "bio": "Dinasti Shah Mir mulai memerintah Kashmir pada 1339; mayoritas rakyat masih berbeda agama dari penguasa, sehingga pengelolaan toleransi menjadi pokok pemerintahan.",
+      "tech": [
+        "Arsip lembah Kashmir",
+        "Jalur gunung dan karavan",
+        "Benteng pegunungan"
+      ],
+      "tradition": {
+        "tax": 0.03
+      },
+      "missions": [
+        {
+          "id": "m0",
+          "title": "Lumbung Srinagar",
+          "metric": "stock",
+          "branch": "Istana",
+          "min": 50
+        },
+        {
+          "id": "m1",
+          "title": "Arsip lembah Kashmir",
+          "metric": "tech",
+          "branch": "Istana",
+          "min": 4
+        },
+        {
+          "id": "m2",
+          "title": "Jalur Kashmir",
+          "metric": "trade",
+          "branch": "Diplomasi",
+          "min": 1
+        },
+        {
+          "id": "m3",
+          "title": "Tata Srinagar",
+          "metric": "stability",
+          "branch": "Ekspansi",
+          "min": 2
+        }
+      ],
+      "events": [
+        {
+          "id": "dewan",
+          "title": "Penataan Srinagar",
+          "text": "Skenario alternatif: Dinasti Shah Mir mulai memerintah Kashmir pada 1339; mayoritas rakyat masih berbeda agama dari penguasa, sehingga pengelolaan toleransi menjadi pokok pemerintahan. Dewan mempertimbangkan penataan kerajaan dan dukungan terhadap masyarakat setempat.",
+          "year": 1350,
+          "historical": false
+        },
+        {
+          "id": "bandar",
+          "title": "Jaringan Srinagar",
+          "text": "Skenario alternatif: saudagar dan pengrajin mengusulkan perlindungan jalur pertukaran. Hasil bergantung pada pilihan kerajaan.",
+          "year": 1350,
+          "historical": false
+        }
+      ]
+    },
+    "Mewar": {
+      "region": "india_south",
+      "capital": "Chittor",
+      "culture": "Tradisi Rajput Sisodia dan pegunungan Aravalli",
+      "relig": "Hindu",
+      "provinceRel": "Hindu",
+      "gov": "Kerajaan Rajput",
+      "title": "Rana",
+      "ruler": "Hammir Singh",
+      "real": true,
+      "bio": "Mewar bangkit kembali dari kekalahan Chittor 1303 di bawah Hammir; titik dan batasnya disederhanakan untuk permainan.",
+      "tech": [
+        "Benteng Chittor",
+        "Pasar lembah Aravalli",
+        "Pasukan berkuda Rajput"
+      ],
+      "tradition": {
+        "army": -0.04
+      },
+      "missions": [
+        {
+          "id": "m0",
+          "title": "Lumbung Chittor",
+          "metric": "stock",
+          "branch": "Istana",
+          "min": 50
+        },
+        {
+          "id": "m1",
+          "title": "Benteng Chittor",
+          "metric": "tech",
+          "branch": "Istana",
+          "min": 4
+        },
+        {
+          "id": "m2",
+          "title": "Jalur Mewar",
+          "metric": "trade",
+          "branch": "Diplomasi",
+          "min": 1
+        },
+        {
+          "id": "m3",
+          "title": "Tata Chittor",
+          "metric": "stability",
+          "branch": "Ekspansi",
+          "min": 2
+        }
+      ],
+      "events": [
+        {
+          "id": "dewan",
+          "title": "Penataan Chittor",
+          "text": "Skenario alternatif: Mewar bangkit kembali dari kekalahan Chittor 1303 di bawah Hammir; titik dan batasnya disederhanakan untuk permainan. Dewan mempertimbangkan penataan kerajaan dan dukungan terhadap masyarakat setempat.",
+          "year": 1350,
+          "historical": false
+        },
+        {
+          "id": "bandar",
+          "title": "Jaringan Chittor",
+          "text": "Skenario alternatif: saudagar dan pengrajin mengusulkan perlindungan jalur pertukaran. Hasil bergantung pada pilihan kerajaan.",
+          "year": 1350,
+          "historical": false
+        }
+      ]
+    },
+    "Ahom": {
+      "region": "mainland",
+      "capital": "Charaideo",
+      "culture": "Lembah Brahmaputra, tradisi Tai dan Assam",
+      "relig": "Animisme",
+      "provinceRel": "Hindu",
+      "gov": "Kerajaan Ahom",
+      "title": "Swargadeo",
+      "ruler": "Sukhrangpha",
+      "real": true,
+      "bio": "Kerajaan Ahom menetap di lembah Brahmaputra sejak abad ke-13; kekuatannya bertumpu pada pengelolaan sawah dan tenaga rakyat.",
+      "tech": [
+        "Pengelolaan sawah dan sungai",
+        "Jalur Brahmaputra",
+        "Benteng tanah dan hutan"
+      ],
+      "tradition": {
+        "mpmax": 0.05
+      },
+      "missions": [
+        {
+          "id": "m0",
+          "title": "Lumbung Charaideo",
+          "metric": "stock",
+          "branch": "Istana",
+          "min": 50
+        },
+        {
+          "id": "m1",
+          "title": "Pengelolaan sawah dan sungai",
+          "metric": "tech",
+          "branch": "Istana",
+          "min": 4
+        },
+        {
+          "id": "m2",
+          "title": "Jalur Brahmaputra",
+          "metric": "trade",
+          "branch": "Diplomasi",
+          "min": 1
+        },
+        {
+          "id": "m3",
+          "title": "Tata Charaideo",
+          "metric": "stability",
+          "branch": "Ekspansi",
+          "min": 2
+        }
+      ],
+      "events": [
+        {
+          "id": "dewan",
+          "title": "Penataan Charaideo",
+          "text": "Skenario alternatif: Kerajaan Ahom menetap di lembah Brahmaputra sejak abad ke-13; kekuatannya bertumpu pada pengelolaan sawah dan tenaga rakyat. Dewan mempertimbangkan penataan kerajaan dan dukungan terhadap masyarakat setempat.",
+          "year": 1350,
+          "historical": false
+        },
+        {
+          "id": "bandar",
+          "title": "Jaringan Charaideo",
+          "text": "Skenario alternatif: saudagar dan pengrajin mengusulkan perlindungan jalur pertukaran. Hasil bergantung pada pilihan kerajaan.",
+          "year": 1350,
+          "historical": false
+        }
+      ]
+    },
+    "Kamata": {
+      "region": "india_south",
+      "capital": "Kamatapur",
+      "culture": "Tradisi Koch, Rajbanshi dan Kamrup",
+      "relig": "Hindu",
+      "provinceRel": "Hindu",
+      "gov": "Kerajaan Kamata",
+      "title": "Raja",
+      "ruler": "Dewan Kamata",
+      "real": false,
+      "bio": "Kamata memegang jalur antara Benggala dan lembah Assam; penguasa dan garis suksesi pada awal 1350 tidak dipastikan sehingga dewan dipakai sebagai contoh.",
+      "tech": [
+        "Arsip Kamatapur",
+        "Jalur sungai Kamata",
+        "Pasukan perbatasan"
+      ],
+      "tradition": {
+        "trade": 0.04
+      },
+      "missions": [
+        {
+          "id": "m0",
+          "title": "Lumbung Kamatapur",
+          "metric": "stock",
+          "branch": "Istana",
+          "min": 50
+        },
+        {
+          "id": "m1",
+          "title": "Arsip Kamatapur",
+          "metric": "tech",
+          "branch": "Istana",
+          "min": 4
+        },
+        {
+          "id": "m2",
+          "title": "Jalur Kamata",
+          "metric": "trade",
+          "branch": "Diplomasi",
+          "min": 1
+        },
+        {
+          "id": "m3",
+          "title": "Tata Kamatapur",
+          "metric": "stability",
+          "branch": "Ekspansi",
+          "min": 2
+        }
+      ],
+      "events": [
+        {
+          "id": "dewan",
+          "title": "Penataan Kamatapur",
+          "text": "Skenario alternatif: Kamata memegang jalur antara Benggala dan lembah Assam; penguasa dan garis suksesi pada awal 1350 tidak dipastikan sehingga dewan dipakai sebagai contoh. Dewan mempertimbangkan penataan kerajaan dan dukungan terhadap masyarakat setempat.",
+          "year": 1350,
+          "historical": false
+        },
+        {
+          "id": "bandar",
+          "title": "Jaringan Kamatapur",
+          "text": "Skenario alternatif: saudagar dan pengrajin mengusulkan perlindungan jalur pertukaran. Hasil bergantung pada pilihan kerajaan.",
+          "year": 1350,
+          "historical": false
+        }
+      ]
+    },
+    "Tripura": {
+      "region": "india_south",
+      "capital": "Rangamati",
+      "culture": "Tradisi Tripuri dan perbukitan timur Benggala",
+      "relig": "Hindu",
+      "provinceRel": "Hindu",
+      "gov": "Kerajaan Tripura",
+      "title": "Maharaja",
+      "ruler": "Dewan Tripura",
+      "real": false,
+      "bio": "Tripura memegang perbukitan antara delta Benggala dan Arakan; urutan penguasa awal 1350 tidak dipastikan sehingga dewan dipakai sebagai contoh.",
+      "tech": [
+        "Arsip perbukitan",
+        "Jalur hutan dan sungai",
+        "Pasukan perbukitan"
+      ],
+      "tradition": {
+        "prod": 0.03
+      },
+      "missions": [
+        {
+          "id": "m0",
+          "title": "Lumbung Rangamati",
+          "metric": "stock",
+          "branch": "Istana",
+          "min": 50
+        },
+        {
+          "id": "m1",
+          "title": "Arsip perbukitan",
+          "metric": "tech",
+          "branch": "Istana",
+          "min": 4
+        },
+        {
+          "id": "m2",
+          "title": "Jalur Tripura",
+          "metric": "trade",
+          "branch": "Diplomasi",
+          "min": 1
+        },
+        {
+          "id": "m3",
+          "title": "Tata Rangamati",
+          "metric": "stability",
+          "branch": "Ekspansi",
+          "min": 2
+        }
+      ],
+      "events": [
+        {
+          "id": "dewan",
+          "title": "Penataan Rangamati",
+          "text": "Skenario alternatif: Tripura memegang perbukitan antara delta Benggala dan Arakan; urutan penguasa awal 1350 tidak dipastikan sehingga dewan dipakai sebagai contoh. Dewan mempertimbangkan penataan kerajaan dan dukungan terhadap masyarakat setempat.",
+          "year": 1350,
+          "historical": false
+        },
+        {
+          "id": "bandar",
+          "title": "Jaringan Rangamati",
+          "text": "Skenario alternatif: saudagar dan pengrajin mengusulkan perlindungan jalur pertukaran. Hasil bergantung pada pilihan kerajaan.",
+          "year": 1350,
+          "historical": false
+        }
+      ]
+    },
+    "Arakan": {
+      "region": "mainland",
+      "capital": "Launggyet",
+      "culture": "Pesisir Arakan, tradisi Rakhine dan jaringan Teluk Benggala",
+      "relig": "Buddha Theravada",
+      "provinceRel": "Buddha Theravada",
+      "gov": "Kerajaan Arakan",
+      "title": "Raja",
+      "ruler": "Dewan Launggyet",
+      "real": false,
+      "bio": "Arakan di antara Burma dan Benggala sering berpindah kekuasaan; penguasa awal 1350 tidak dipastikan sehingga dewan dipakai sebagai contoh.",
+      "tech": [
+        "Arsip Launggyet",
+        "Bandar Arakan",
+        "Armada sungai dan pesisir"
+      ],
+      "tradition": {
+        "trade": 0.04
+      },
+      "missions": [
+        {
+          "id": "m0",
+          "title": "Lumbung Launggyet",
+          "metric": "stock",
+          "branch": "Istana",
+          "min": 50
+        },
+        {
+          "id": "m1",
+          "title": "Arsip Launggyet",
+          "metric": "tech",
+          "branch": "Istana",
+          "min": 4
+        },
+        {
+          "id": "m2",
+          "title": "Bandar Arakan",
+          "metric": "trade",
+          "branch": "Diplomasi",
+          "min": 1
+        },
+        {
+          "id": "m3",
+          "title": "Tata Launggyet",
+          "metric": "stability",
+          "branch": "Ekspansi",
+          "min": 2
+        }
+      ],
+      "events": [
+        {
+          "id": "dewan",
+          "title": "Penataan Launggyet",
+          "text": "Skenario alternatif: Arakan di antara Burma dan Benggala sering berpindah kekuasaan; penguasa awal 1350 tidak dipastikan sehingga dewan dipakai sebagai contoh. Dewan mempertimbangkan penataan kerajaan dan dukungan terhadap masyarakat setempat.",
+          "year": 1350,
+          "historical": false
+        },
+        {
+          "id": "bandar",
+          "title": "Jaringan Launggyet",
+          "text": "Skenario alternatif: saudagar dan pengrajin mengusulkan perlindungan jalur pertukaran. Hasil bergantung pada pilihan kerajaan.",
+          "year": 1350,
+          "historical": false
+        }
+      ]
+    },
+    "Reddi": {
+      "region": "india_south",
+      "capital": "Kondavidu",
+      "culture": "Tradisi Telugu dan pesisir Andhra",
+      "relig": "Hindu",
+      "provinceRel": "Hindu",
+      "gov": "Kerajaan Reddi",
+      "title": "Raja",
+      "ruler": "Prolaya Vema Reddy",
+      "real": true,
+      "bio": "Kerajaan Reddi berdiri di pesisir Andhra setelah runtuhnya Kakatiya dan memerintah dari Kondavidu; wilayah dalam permainan hanya pendekatan.",
+      "tech": [
+        "Arsip Kondavidu",
+        "Pesisir Andhra",
+        "Benteng dan prajurit Reddi"
+      ],
+      "tradition": {
+        "prod": 0.04
+      },
+      "missions": [
+        {
+          "id": "m0",
+          "title": "Lumbung Kondavidu",
+          "metric": "stock",
+          "branch": "Istana",
+          "min": 50
+        },
+        {
+          "id": "m1",
+          "title": "Arsip Kondavidu",
+          "metric": "tech",
+          "branch": "Istana",
+          "min": 4
+        },
+        {
+          "id": "m2",
+          "title": "Pesisir Andhra",
+          "metric": "trade",
+          "branch": "Diplomasi",
+          "min": 1
+        },
+        {
+          "id": "m3",
+          "title": "Tata Kondavidu",
+          "metric": "stability",
+          "branch": "Ekspansi",
+          "min": 2
+        }
+      ],
+      "events": [
+        {
+          "id": "dewan",
+          "title": "Penataan Kondavidu",
+          "text": "Skenario alternatif: Kerajaan Reddi berdiri di pesisir Andhra setelah runtuhnya Kakatiya dan memerintah dari Kondavidu; wilayah dalam permainan hanya pendekatan. Dewan mempertimbangkan penataan kerajaan dan dukungan terhadap masyarakat setempat.",
+          "year": 1350,
+          "historical": false
+        },
+        {
+          "id": "bandar",
+          "title": "Jaringan Kondavidu",
+          "text": "Skenario alternatif: saudagar dan pengrajin mengusulkan perlindungan jalur pertukaran. Hasil bergantung pada pilihan kerajaan.",
+          "year": 1350,
+          "historical": false
+        }
+      ]
+    },
+    "Venad": {
+      "region": "india_south",
+      "capital": "Quilon",
+      "culture": "Tradisi Malayali, Tamil dan pelabuhan Kerala selatan",
+      "relig": "Hindu",
+      "provinceRel": "Hindu",
+      "gov": "Kerajaan Venad",
+      "title": "Raja",
+      "ruler": "Dewan Venad",
+      "real": false,
+      "bio": "Venad memegang pelabuhan Quilon dan pesisir selatan Kerala; urutan penguasa awal 1350 tidak dipastikan sehingga dewan dipakai sebagai contoh.",
+      "tech": [
+        "Arsip Quilon",
+        "Bandar lada",
+        "Prajurit Nair"
+      ],
+      "tradition": {
+        "trade": 0.05
+      },
+      "missions": [
+        {
+          "id": "m0",
+          "title": "Lumbung Quilon",
+          "metric": "stock",
+          "branch": "Istana",
+          "min": 50
+        },
+        {
+          "id": "m1",
+          "title": "Arsip Quilon",
+          "metric": "tech",
+          "branch": "Istana",
+          "min": 4
+        },
+        {
+          "id": "m2",
+          "title": "Bandar Quilon",
+          "metric": "trade",
+          "branch": "Diplomasi",
+          "min": 1
+        },
+        {
+          "id": "m3",
+          "title": "Tata Quilon",
+          "metric": "stability",
+          "branch": "Ekspansi",
+          "min": 2
+        }
+      ],
+      "events": [
+        {
+          "id": "dewan",
+          "title": "Penataan Quilon",
+          "text": "Skenario alternatif: Venad memegang pelabuhan Quilon dan pesisir selatan Kerala; urutan penguasa awal 1350 tidak dipastikan sehingga dewan dipakai sebagai contoh. Dewan mempertimbangkan penataan kerajaan dan dukungan terhadap masyarakat setempat.",
+          "year": 1350,
+          "historical": false
+        },
+        {
+          "id": "bandar",
+          "title": "Jaringan Quilon",
+          "text": "Skenario alternatif: saudagar dan pengrajin mengusulkan perlindungan jalur pertukaran. Hasil bergantung pada pilihan kerajaan.",
+          "year": 1350,
+          "historical": false
+        }
+      ]
+    },
+    "Kolathunadu": {
+      "region": "india_south",
+      "capital": "Kannur",
+      "culture": "Tradisi Malayali dan pelabuhan Kerala utara",
+      "relig": "Hindu",
+      "provinceRel": "Hindu",
+      "gov": "Kerajaan Kolathunadu",
+      "title": "Raja",
+      "ruler": "Dewan Kolathunadu",
+      "real": false,
+      "bio": "Kolathunadu memegang pantai Kerala utara dan perdagangan lada; penguasa awal 1350 tidak dipastikan sehingga dewan dipakai sebagai contoh.",
+      "tech": [
+        "Arsip Kannur",
+        "Bandar lada utara",
+        "Prajurit pesisir"
+      ],
+      "tradition": {
+        "trade": 0.04
+      },
+      "missions": [
+        {
+          "id": "m0",
+          "title": "Lumbung Kannur",
+          "metric": "stock",
+          "branch": "Istana",
+          "min": 50
+        },
+        {
+          "id": "m1",
+          "title": "Arsip Kannur",
+          "metric": "tech",
+          "branch": "Istana",
+          "min": 4
+        },
+        {
+          "id": "m2",
+          "title": "Bandar Kannur",
+          "metric": "trade",
+          "branch": "Diplomasi",
+          "min": 1
+        },
+        {
+          "id": "m3",
+          "title": "Tata Kannur",
+          "metric": "stability",
+          "branch": "Ekspansi",
+          "min": 2
+        }
+      ],
+      "events": [
+        {
+          "id": "dewan",
+          "title": "Penataan Kannur",
+          "text": "Skenario alternatif: Kolathunadu memegang pantai Kerala utara dan perdagangan lada; penguasa awal 1350 tidak dipastikan sehingga dewan dipakai sebagai contoh. Dewan mempertimbangkan penataan kerajaan dan dukungan terhadap masyarakat setempat.",
+          "year": 1350,
+          "historical": false
+        },
+        {
+          "id": "bandar",
+          "title": "Jaringan Kannur",
+          "text": "Skenario alternatif: saudagar dan pengrajin mengusulkan perlindungan jalur pertukaran. Hasil bergantung pada pilihan kerajaan.",
+          "year": 1350,
+          "historical": false
+        }
+      ]
+    },
+    "Kochi": {
+      "region": "india_south",
+      "capital": "Kochi",
+      "culture": "Tradisi Malayali dan pelabuhan Kochi",
+      "relig": "Hindu",
+      "provinceRel": "Hindu",
+      "gov": "Kerajaan Kochi",
+      "title": "Raja",
+      "ruler": "Dewan Kochi",
+      "real": false,
+      "bio": "Kochi tumbuh sebagai bandar dan muara sungai di Kerala tengah; penguasa awal 1350 tidak dipastikan sehingga dewan dipakai sebagai contoh.",
+      "tech": [
+        "Arsip Kochi",
+        "Bandar muara",
+        "Armada sungai"
+      ],
+      "tradition": {
+        "trade": 0.04
+      },
+      "missions": [
+        {
+          "id": "m0",
+          "title": "Lumbung Kochi",
+          "metric": "stock",
+          "branch": "Istana",
+          "min": 50
+        },
+        {
+          "id": "m1",
+          "title": "Arsip Kochi",
+          "metric": "tech",
+          "branch": "Istana",
+          "min": 4
+        },
+        {
+          "id": "m2",
+          "title": "Bandar Kochi",
+          "metric": "trade",
+          "branch": "Diplomasi",
+          "min": 1
+        },
+        {
+          "id": "m3",
+          "title": "Tata Kochi",
+          "metric": "stability",
+          "branch": "Ekspansi",
+          "min": 2
+        }
+      ],
+      "events": [
+        {
+          "id": "dewan",
+          "title": "Penataan Kochi",
+          "text": "Skenario alternatif: Kochi tumbuh sebagai bandar dan muara sungai di Kerala tengah; penguasa awal 1350 tidak dipastikan sehingga dewan dipakai sebagai contoh. Dewan mempertimbangkan penataan kerajaan dan dukungan terhadap masyarakat setempat.",
+          "year": 1350,
+          "historical": false
+        },
+        {
+          "id": "bandar",
+          "title": "Jaringan Kochi",
+          "text": "Skenario alternatif: saudagar dan pengrajin mengusulkan perlindungan jalur pertukaran. Hasil bergantung pada pilihan kerajaan.",
+          "year": 1350,
+          "historical": false
+        }
+      ]
+    },
+    "Sakya": {
+      "region": "china",
+      "capital": "Sakya",
+      "culture": "Tradisi Tibet dan biara Sakya",
+      "relig": "Buddha Vajrayana",
+      "provinceRel": "Buddha Vajrayana",
+      "gov": "Pemerintahan biara",
+      "title": "Dewan",
+      "ruler": "Dewan Sakya",
+      "real": false,
+      "bio": "Sakya memerintah Tibet dengan dukungan Yuan; pada 1350 pengaruhnya mulai ditantang keluarga-keluarga setempat. Awal permainan: negara upeti Yuan.",
+      "tech": [
+        "Arsip biara",
+        "Jalur dataran tinggi",
+        "Pasukan pegunungan"
+      ],
+      "tradition": {
+        "tolT": 1
+      },
+      "missions": [
+        {
+          "id": "m0",
+          "title": "Lumbung Sakya",
+          "metric": "stock",
+          "branch": "Istana",
+          "min": 50
+        },
+        {
+          "id": "m1",
+          "title": "Arsip biara",
+          "metric": "tech",
+          "branch": "Istana",
+          "min": 4
+        },
+        {
+          "id": "m2",
+          "title": "Jalur dataran tinggi",
+          "metric": "trade",
+          "branch": "Diplomasi",
+          "min": 1
+        },
+        {
+          "id": "m3",
+          "title": "Tata Sakya",
+          "metric": "stability",
+          "branch": "Ekspansi",
+          "min": 2
+        }
+      ],
+      "events": [
+        {
+          "id": "dewan",
+          "title": "Penataan Sakya",
+          "text": "Skenario alternatif: Sakya memerintah Tibet dengan dukungan Yuan; pada 1350 pengaruhnya mulai ditantang keluarga-keluarga setempat. Awal permainan: negara upeti Yuan. Dewan mempertimbangkan penataan kerajaan dan dukungan terhadap masyarakat setempat.",
+          "year": 1350,
+          "historical": false
+        },
+        {
+          "id": "bandar",
+          "title": "Jaringan Sakya",
+          "text": "Skenario alternatif: saudagar dan pengrajin mengusulkan perlindungan jalur pertukaran. Hasil bergantung pada pilihan kerajaan.",
+          "year": 1350,
+          "historical": false
+        }
+      ]
+    },
+    "Moghulistan": {
+      "region": "india_sultan",
+      "capital": "Almalik",
+      "culture": "Tradisi Mongol-Turki, padang rumput dan oasis Tarim",
+      "relig": "Islam Sunni",
+      "provinceRel": "Islam Sunni",
+      "gov": "Khanat Moghulistan",
+      "title": "Khan",
+      "ruler": "Tughluq Timur",
+      "real": true,
+      "bio": "Moghulistan terbentuk dari bagian timur Khanat Chagatai sekitar 1347; jalur oasis Tarim dan padang Ili adalah intinya. Batas dalam permainan disederhanakan.",
+      "tech": [
+        "Arsip padang dan oasis",
+        "Karavan Jalur Sutra",
+        "Pasukan berkuda"
+      ],
+      "tradition": {
+        "mpmax": 0.05
+      },
+      "missions": [
+        {
+          "id": "m0",
+          "title": "Lumbung Almalik",
+          "metric": "stock",
+          "branch": "Istana",
+          "min": 50
+        },
+        {
+          "id": "m1",
+          "title": "Arsip padang dan oasis",
+          "metric": "tech",
+          "branch": "Istana",
+          "min": 4
+        },
+        {
+          "id": "m2",
+          "title": "Karavan Jalur Sutra",
+          "metric": "trade",
+          "branch": "Diplomasi",
+          "min": 1
+        },
+        {
+          "id": "m3",
+          "title": "Tata Almalik",
+          "metric": "stability",
+          "branch": "Ekspansi",
+          "min": 2
+        }
+      ],
+      "events": [
+        {
+          "id": "dewan",
+          "title": "Penataan Almalik",
+          "text": "Skenario alternatif: Moghulistan terbentuk dari bagian timur Khanat Chagatai sekitar 1347; jalur oasis Tarim dan padang Ili adalah intinya. Batas dalam permainan disederhanakan. Dewan mempertimbangkan penataan kerajaan dan dukungan terhadap masyarakat setempat.",
+          "year": 1350,
+          "historical": false
+        },
+        {
+          "id": "bandar",
+          "title": "Jaringan Almalik",
+          "text": "Skenario alternatif: saudagar dan pengrajin mengusulkan perlindungan jalur pertukaran. Hasil bergantung pada pilihan kerajaan.",
+          "year": 1350,
+          "historical": false
+        }
+      ]
+    },
+    "Qaraunas": {
+      "region": "india_sultan",
+      "capital": "Kabul",
+      "culture": "Tradisi Mongol-Turki dan pegunungan Hindu Kush",
+      "relig": "Islam Sunni",
+      "provinceRel": "Islam Sunni",
+      "gov": "Emirat Qaraunas",
+      "title": "Amir",
+      "ruler": "Qazaghan",
+      "real": true,
+      "bio": "Kelompok Qaraunas dipimpin Qazaghan menguasai wilayah Afghanistan timur dan Transoksiana pada pertengahan abad ke-14; batas disederhanakan.",
+      "tech": [
+        "Arsip pegunungan",
+        "Jalur Kabul",
+        "Pasukan berkuda"
+      ],
+      "tradition": {
+        "army": -0.04
+      },
+      "missions": [
+        {
+          "id": "m0",
+          "title": "Lumbung Kabul",
+          "metric": "stock",
+          "branch": "Istana",
+          "min": 50
+        },
+        {
+          "id": "m1",
+          "title": "Arsip pegunungan",
+          "metric": "tech",
+          "branch": "Istana",
+          "min": 4
+        },
+        {
+          "id": "m2",
+          "title": "Jalur Kabul",
+          "metric": "trade",
+          "branch": "Diplomasi",
+          "min": 1
+        },
+        {
+          "id": "m3",
+          "title": "Tata Kabul",
+          "metric": "stability",
+          "branch": "Ekspansi",
+          "min": 2
+        }
+      ],
+      "events": [
+        {
+          "id": "dewan",
+          "title": "Penataan Kabul",
+          "text": "Skenario alternatif: Kelompok Qaraunas dipimpin Qazaghan menguasai wilayah Afghanistan timur dan Transoksiana pada pertengahan abad ke-14; batas disederhanakan. Dewan mempertimbangkan penataan kerajaan dan dukungan terhadap masyarakat setempat.",
+          "year": 1350,
+          "historical": false
+        },
+        {
+          "id": "bandar",
+          "title": "Jaringan Kabul",
+          "text": "Skenario alternatif: saudagar dan pengrajin mengusulkan perlindungan jalur pertukaran. Hasil bergantung pada pilihan kerajaan.",
+          "year": 1350,
+          "historical": false
+        }
+      ]
+    },
+    "Horde Emas": {
+      "region": "india_sultan",
+      "capital": "Turkistan",
+      "culture": "Tradisi Mongol-Turki dan padang rumput Asia Tengah",
+      "relig": "Islam Sunni",
+      "provinceRel": "Islam Sunni",
+      "gov": "Ulus Jochi",
+      "title": "Khan",
+      "ruler": "Jani Beg",
+      "real": true,
+      "bio": "Jani Beg memerintah Horde Emas (1342–1357); yang ditampilkan hanya tepi tenggara wilayahnya. Batas disederhanakan.",
+      "tech": [
+        "Arsip padang rumput",
+        "Karavan stepa",
+        "Pasukan berkuda"
+      ],
+      "tradition": {
+        "army": -0.04
+      },
+      "missions": [
+        {
+          "id": "m0",
+          "title": "Lumbung Turkistan",
+          "metric": "stock",
+          "branch": "Istana",
+          "min": 50
+        },
+        {
+          "id": "m1",
+          "title": "Arsip padang rumput",
+          "metric": "tech",
+          "branch": "Istana",
+          "min": 4
+        },
+        {
+          "id": "m2",
+          "title": "Karavan stepa",
+          "metric": "trade",
+          "branch": "Diplomasi",
+          "min": 1
+        },
+        {
+          "id": "m3",
+          "title": "Tata Turkistan",
+          "metric": "stability",
+          "branch": "Ekspansi",
+          "min": 2
+        }
+      ],
+      "events": [
+        {
+          "id": "dewan",
+          "title": "Penataan Turkistan",
+          "text": "Skenario alternatif: Jani Beg memerintah Horde Emas (1342–1357); yang ditampilkan hanya tepi tenggara wilayahnya. Batas disederhanakan. Dewan mempertimbangkan penataan kerajaan dan dukungan terhadap masyarakat setempat.",
+          "year": 1350,
+          "historical": false
+        },
+        {
+          "id": "bandar",
+          "title": "Jaringan Turkistan",
+          "text": "Skenario alternatif: saudagar dan pengrajin mengusulkan perlindungan jalur pertukaran. Hasil bergantung pada pilihan kerajaan.",
+          "year": 1350,
+          "historical": false
+        }
+      ]
     }
   },
   "newNations": [
@@ -2133,5 +3057,21 @@
     "Hanthawaddy",
     "Mong Mao"
   ],
-  "sources": "docs/RISET_ASIA_TIMUR.md"
+  "sources": "docs/RISET_ASIA_TIMUR.md",
+  "detailNations": [
+    "Kashmir",
+    "Mewar",
+    "Ahom",
+    "Kamata",
+    "Tripura",
+    "Arakan",
+    "Reddi",
+    "Venad",
+    "Kolathunadu",
+    "Kochi",
+    "Sakya",
+    "Moghulistan",
+    "Qaraunas",
+    "Horde Emas"
+  ]
 }

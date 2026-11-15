@@ -60,6 +60,7 @@ const allocId=(kind,name)=>stableIds.get(kind+'|'+name)||++id;
 const seedPts = LAND.map(s => P(s[1], s[2]));
 const inRing = (ring, x, y) => { let c = false; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) { const [xi, yi] = ring[i], [xj, yj] = ring[j]; if ((yi > y) !== (yj > y) && x < (xj - xi)*(y - yi)/(yj - yi) + xi) c = !c; } return c; };
 const parts = LAND.map(() => []);
+LAND.forEach((s,i)=>{ if(!land.some(poly=>inRing(poly[0],seedPts[i][0],seedPts[i][1])&&!poly.slice(1).some(h=>inRing(h,seedPts[i][0],seedPts[i][1])))) console.warn('titik di laut:',s[0],s[1],s[2]); });
 const orphans = [];
 land.forEach(poly => {
   const inside = []; seedPts.forEach((pt, i) => { if (inRing(poly[0], pt[0], pt[1]) && !poly.slice(1).some(h => inRing(h, pt[0], pt[1]))) inside.push(i); });
@@ -186,6 +187,6 @@ const RIVERS = [
 const rivers = RIVERS.map(r => { let d=''; r.forEach(([lo,la],i)=>{ const [x,y]=P(lo,la); d += (i?'L':'M')+round(x)+' '+round(y)+' '; }); return d.trim(); });
 const lakes = [[98.85,2.65,.28,.14]].map(([lo,la,rx,ry]) => { let d=''; for (let i=0;i<24;i++){ const a=i/24*Math.PI*2; const [x,y]=P(lo+Math.cos(a)*rx, la+Math.sin(a)*ry); d += (i?'L':'M')+round(x)+' '+round(y)+' '; } return d+'Z'; });
 provinces.sort((a,b)=>a.id-b.id);
-const out = {mapVersion:4,projection:'cylindrical-equal-area',geo:B,legacyTransform:previous.legacyTransform, W: round(W), H: round(H), coast, provinces, nations, rivers, lakes, adj, edges, straits };
+const out = {mapVersion:5,projection:'cylindrical-equal-area',geo:B,legacyTransform:previous.legacyTransform, W: round(W), H: round(H), coast, provinces, nations, rivers, lakes, adj, edges, straits };
 fs.writeFileSync('data/map-data.json', JSON.stringify(out));
 console.log('provinsi:', provinces.length, 'W', W.toFixed(1), 'H', H.toFixed(1), 'bytes', JSON.stringify(out).length);

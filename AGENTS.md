@@ -279,3 +279,6 @@ Cache detail menyimpan area ekstra terbatas di sekitar viewport (`detailPadding`
 
 ## Asia Selatan dan penjelajahan
 Peta versi 4 menambahkan profil Asia Selatan dan `bengal` node. `fixSouthWorld` menjaga ID, menambah bangsa, menggeser koordinat armada versi 3 sebesar 25×1600/54 dan menghitung ulang rute; migrasi v1/v2 mesti dijalankan terlebih dahulu. `G.explored` adalah wilayah yang sudah diketahui pemain, bukan penglihatan unit taktis; `revealExploration` diperbarui tiap hari. Save lama memulai dengan 228 wilayah lama diketahui. Pertahankan kemampuan mengarahkan armada ke laut yang tertutup dan kompatibilitas angkutan. Riset dan batas ada di docs/ASIA_SELATAN_DAN_PENJELAJAHAN.md.
+
+## Perincian Asia (peta v5)
+Lihat docs/PERINCIAN_ASIA.md. Titik tambahan ada di tools/seeds-detail.mjs (applyDetail); profil negara baru dibuat tools/add-profiles.py. Selalu bangun peta dari data/map-data.json yang di-commit (ID stabil); titik harus di daratan. fixDetailWorld memigrasi mapVersion 5 tanpa mengubah progres lama. Sakya upeti Yuan. tradeNode punya penggantian untuk Asia Tengah/Arakan/Ahom.

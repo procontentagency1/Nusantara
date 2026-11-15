@@ -10,7 +10,7 @@ with sync_playwright() as p:
  page.goto('http://127.0.0.1:%d/'%s.server_port);page.wait_for_timeout(1000)
  checks=page.evaluate('''fixture=>{
   G=fixture.save;fixSave();setWorld();const e=fixture.expected,f=G.fleets.find(x=>x.id===e.fleet),shift=25*1600/54;
-  const out={version:G.mapVersion===4,ids:fixture.provinceIds.every(p=>PROV[p[0]]?.n===p[1]),cargo:f.cargo?.id===e.army,position:Math.hypot(f.x-e.x-shift,f.y-e.y)<20,route:f.landing===e.target&&f.path.length>0,knownOld:!!G.explored[byName('Bali').id],newHidden:!G.explored[byName('Delhi').id],states:SOUTH_NATIONS.every(n=>NATS[n]&&alive(n)&&G.armies.some(a=>a.nat===n))};
+  const out={version:G.mapVersion===5,ids:fixture.provinceIds.every(p=>PROV[p[0]]?.n===p[1]),cargo:f.cargo?.id===e.army,position:Math.hypot(f.x-e.x-shift,f.y-e.y)<20,route:f.landing===e.target&&f.path.length>0,knownOld:!!G.explored[byName('Bali').id],newHidden:!G.explored[byName('Delhi').id],states:SOUTH_NATIONS.every(n=>NATS[n]&&alive(n)&&G.armies.some(a=>a.nat===n))};
   const count=G.armies.length,ships=G.fleets.length;fixSave();out.idempotent=G.armies.length===count&&G.fleets.length===ships;
   for(let i=0;i<2000&&f.cargo;i++){G.d=1;navyDay();}out.arrival=!f.cargo&&G.armies.some(a=>a.id===e.army&&a.loc===e.target);
   newGame('Komunitas Taiwan');beginGame();const home=NATS[G.nat].capital,far=byName('Bali');out.fogHome=explored(home.id);out.fogFar=!explored(far.id)&&!knownNation('Bali')&&!!resourceRoute('Bali').reason;
